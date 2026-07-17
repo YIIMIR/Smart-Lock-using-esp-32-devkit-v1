@@ -185,7 +185,7 @@ This project helped me understand:
 
 ## Acknowledgements
 
-I would like to thank **Mr. Ankit Kumar**, my mentor at the **IoT Lab, NITTTR Bhopal**, for his guidance throughout this project. His structured learning approach and hands-on assignments helped me build a strong foundation in ESP32 programming, embedded systems, and IoT, making it possible for me to design and implement this project independently.
+Special thanks to **Mr. Ankit Kumar**, my mentor at the **IoT Lab, NITTTR Bhopal**, for his guidance, structured assignments, and continuous encouragement throughout my IoT learning journey. His mentorship played a significant role in helping me build this project and dudes chill.
 
 ## Author
 

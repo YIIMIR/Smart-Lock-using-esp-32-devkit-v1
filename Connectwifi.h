@@ -7,7 +7,7 @@
 
 #define WIFI_SSID    "IOT LAB"
 
-#define WIFI_PASSWORD  "iot_12345"
+#define WIFI_PASSWORD  "********"
 
 
 void connectWiFi();

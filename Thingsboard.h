@@ -1,7 +1,7 @@
 #ifndef Thingsboard_h
 #define Thingsboard_h
 
-#define TOKEN      "qtkvn16v3hulgg6zzbxy"
+#define TOKEN      "add ur lisence key here"
 #define THINGSBOARD_SERVER "thingsboard.cloud"
 
 #include <PubSubClient.h>
