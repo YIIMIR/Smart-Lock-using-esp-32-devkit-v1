@@ -204,7 +204,7 @@ void loop(){
 
   
 
-   // Clear password after checking
+   // clear password after checking
 
     enteredPassword = "";
 
@@ -222,7 +222,7 @@ void loop(){
 
   
 
-   // Show stars instead of actual password
+   // show stars instead of actual password
 
    for (int i = 0; i < enteredPassword.length(); i++) {
 
